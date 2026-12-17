@@ -1,0 +1,60 @@
+name: memory_care_app
+description: "MemoryCare: تطبيق رعاية لمرضى الذاكرة، مع مساعد ذكي (دِماغو) للتذكير والمتابعة."
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  supabase_flutter: ^2.18.3
+  image_picker: ^1.2.4
+  intl: ^0.20.3
+  shared_preferences: ^2.5.3
+  flutter_map: ^8.3.2
+  latlong2: ^0.10.1
+  http: ^1.6.0
+  awesome_notifications: ^0.12.1
+  geolocator: ^14.1.2
+  lottie: ^3.8.2
+  flutter_tts: ^4.2.5
+  speech_to_text: ^7.5.0
+
+  # مؤقتاً: هتتشال في خطوة شاشة الـ Splash
+  easy_splash_screen: ^1.0.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter_launcher_icons:
+  android: true
+  image_path: "assets/images/launcher_icon.png"
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/images/launcher_icon_foreground.png"
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/lottie/
+
+  fonts:
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/Cairo-Regular.ttf
+        - asset: assets/fonts/Cairo-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Cairo-Bold.ttf
+          weight: 700
